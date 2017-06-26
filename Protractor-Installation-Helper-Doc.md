@@ -70,7 +70,7 @@ If any error occurred, please follow the below steps.
 Clone PortfolioTracker-UI-Regression Project from GIT repository. (Refer GIT helper doc)
 
 
-**Step 5:  Install Editor **
+**Step 5:  Install Editor**
 
 Install **SubLime Text 3** Editor and open the project folder to view scripts.
 
