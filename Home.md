@@ -1,5 +1,5 @@
 
-Step 1:  Install Node JS
+**Step 1:  Install Node JS**
 
 Node JS download: https://nodejs.org/en/ 
 
@@ -9,7 +9,7 @@ Step 2:   Install Protractor
 
 npm config set proxy "http://<EID>:<Passwd>@proxy.kdc.capitalone.com:8099"
 
-https://www.google.com/search?q=rama&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi5sqPmptrUAhXGjz4KHQnGAkYQ_AUICigB&biw=1229&bih=598#imgrc=F45kZzoWIAFo_M:
+![](http://i67.tinypic.com/15wnk1i.jpg)
 
  
 
